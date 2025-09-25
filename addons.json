@@ -1,0 +1,85 @@
+{
+  "categories": [
+    {
+      "name": "Lawn Care",
+      "items": [
+        {
+          "id": "mow-biweekly",
+          "label": "Mow (bi\u2011weekly) \u2013 per visit",
+          "unit": "visit",
+          "price": 55
+        },
+        {
+          "id": "fert-app",
+          "label": "Fertilizer + Weed Control (per application)",
+          "unit": "app",
+          "price": 75
+        },
+        {
+          "id": "lawn-leveling",
+          "label": "Lawn Leveling (topsoil per yard)",
+          "unit": "yard",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "name": "Landscape Beds",
+      "items": [
+        {
+          "id": "mulch",
+          "label": "Mulch Install (per yard)",
+          "unit": "yard",
+          "price": 90
+        },
+        {
+          "id": "bed-pre",
+          "label": "Bed Pre\u2011Emergent + Hand Weeding",
+          "unit": "flat",
+          "price": 85
+        },
+        {
+          "id": "edge-cut",
+          "label": "Bed Edge Cut & Shape (per lf)",
+          "unit": "lf",
+          "price": 2.25
+        }
+      ]
+    },
+    {
+      "name": "Cleanup / Seasonal",
+      "items": [
+        {
+          "id": "leaf-clean",
+          "label": "Leaf Cleanup (per crew hr)",
+          "unit": "hr",
+          "price": 55
+        },
+        {
+          "id": "gutter-clean",
+          "label": "Gutter Cleaning",
+          "unit": "flat",
+          "price": 120
+        },
+        {
+          "id": "storm-debris",
+          "label": "Storm Debris Haul (per load)",
+          "unit": "load",
+          "price": 160
+        }
+      ]
+    }
+  ],
+  "scopePresets": [
+    "Mow, trim, blow hard surfaces",
+    "Spread mulch, edge bed borders, tidy beds",
+    "Apply weed control to beds & lawn per label",
+    "Leaf cleanup & haul off debris",
+    "Lawn leveling: topsoil spread/grade as marked",
+    "Gutter cleaning; bag/haul debris"
+  ],
+  "termsPresets": [
+    "50% deposit to schedule; balance due on completion. Proposal valid 15 days.",
+    "30% deposit; balance due net 7. Proposal valid 30 days."
+  ]
+}

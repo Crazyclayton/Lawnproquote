@@ -1,0 +1,25 @@
+:root{ --brand:#1c7c3e; --line:#e5e7eb; --bg:#f6f7f9; --ink:#0f172a; --muted:#667085 }
+*{ box-sizing:border-box } html,body{ margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif }
+.container{ max-width:1100px; margin:0 auto; padding:16px }
+header{ background:var(--brand); color:#fff; padding:12px 16px; position:sticky; top:0; z-index:10 }
+.title{ font-size:18px; margin:0; display:flex; align-items:center; gap:10px }
+.card{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px; margin:12px 0 }
+.grid.two{ display:grid; gap:12px; grid-template-columns:1fr 1fr }
+label{ font-size:.85rem; color:var(--muted) }
+select,input,textarea,button{ width:100%; padding:10px 12px; border:1px solid #d0d5dd; border-radius:10px; background:#fff }
+select{ appearance:none; background-image:linear-gradient(45deg,transparent 50%,#667085 50%),linear-gradient(135deg,#667085 50%,transparent 50%),linear-gradient(to right,#fff,#fff); background-position:calc(100% - 20px) calc(1em + 2px),calc(100% - 15px) calc(1em + 2px),calc(100% - 2.5em) 0.5em; background-size:5px 5px,5px 5px,1px 1.8em; background-repeat:no-repeat }
+.row{ display:grid; grid-template-columns:40px 1.4fr .7fr .6fr .8fr .9fr .7fr .8fr 48px; gap:8px; align-items:center; padding:6px 0; border-top:1px solid var(--line) }
+.row.head{ font-weight:600; background:#f8fafc; border-radius:8px }
+.badge{ padding:.2rem .5rem; font-size:.75rem; border-radius:999px; border:1px solid #ccebd7; background:#e6f4ea; color:#14532d }
+.toolbar{ display:flex; gap:8px }
+.actionbar{ display:flex; gap:8px; align-items:center; }
+.actionbar select{ width:auto; min-width:220px }
+.small{ color:#667085; font-size:.85rem }
+.right{ text-align:right }
+.hidden{ display:none!important }
+#client-proposal img, #quote-sheet img, #proposal-form img{ width:100%; border-radius:8px; border:1px solid #eee }
+.grid-two{ display:grid; gap:12px } @media(min-width:760px){ .grid-two{ grid-template-columns:1fr 1fr } }
+.sheet{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px }
+.signature{ display:flex; gap:12px; margin-top:16px }
+.sigline{ flex:1; border-top:1px solid #333; padding-top:4px; text-align:center; }
+h2.titleline{ margin:.2rem 0; border-bottom:1px solid var(--line); padding-bottom:.4rem }

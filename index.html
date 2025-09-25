@@ -1,0 +1,155 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Scenic Roots – Quoter (Dropdown + SOW)</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1 class="title">Scenic Roots – Quoter <span class="badge">Dropdown + Scope of Work</span></h1>
+    <div class="actionbar">
+      <select id="actions">
+        <option value="">Actions…</option>
+        <option value="client">Open Client Proposal</option>
+        <option value="quote-sheet">Open Quick Quote Sheet</option>
+        <option value="proposal-form">Open Proposal Form (with SOW)</option>
+        <option value="save">Save (local)</option>
+        <option value="load">Load (local)</option>
+        <option value="png">Export current view PNG</option>
+        <option value="pdf">Export current view PDF</option>
+        <option value="clear">Clear Lines</option>
+      </select>
+      <button id="go">Go</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card grid two">
+    <div>
+      <label>Business</label>
+      <select id="biz-name">
+        <option>Scenic Roots Lawn Care & Landscaping</option>
+      </select>
+      <div class="grid two" style="margin-top:8px">
+        <div>
+          <label>Phone</label>
+          <select id="biz-phone">
+            <option>615-308-8477</option>
+          </select>
+        </div>
+        <div>
+          <label>Email</label>
+          <select id="biz-email">
+            <option>info@scenicroots.net</option>
+            <option>quotes@scenicroots.net</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div>
+      <label>Settings Presets</label>
+      <div class="grid two">
+        <div>
+          <select id="crew-rate">
+            <option value="55">Blended crew $55/hr</option>
+            <option value="60">Blended crew $60/hr</option>
+          </select>
+        </div>
+        <div>
+          <select id="target-profit">
+            <option value="20">Target profit 20%</option>
+            <option value="25" selected>Target profit 25%</option>
+            <option value="30">Target profit 30%</option>
+          </select>
+        </div>
+        <div>
+          <select id="overhead">
+            <option value="10" selected>Overhead 10%</option>
+            <option value="12">Overhead 12%</option>
+          </select>
+        </div>
+        <div>
+          <select id="sales-tax">
+            <option value="0">Sales tax 0%</option>
+            <option value="9.75">Sales tax 9.75% (TN)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card grid two">
+    <div>
+      <label>Client</label>
+      <div class="grid two">
+        <div>
+          <select id="client-name">
+            <option value="">Select…</option>
+            <option>New Client</option>
+            <option>Existing Client</option>
+          </select>
+        </div>
+        <div>
+          <select id="client-address">
+            <option value="">Address later</option>
+            <option>Use current location (note)</option>
+          </select>
+        </div>
+        <div>
+          <select id="status">
+            <option>Draft</option><option>Sent</option><option>Approved</option>
+          </select>
+        </div>
+        <div>
+          <select id="terms"></select>
+        </div>
+      </div>
+      <div style="margin-top:8px">
+        <label>Global Scope of Work</label>
+        <select id="sow-global"></select>
+      </div>
+    </div>
+
+    <div>
+      <label>Photos</label>
+      <input id="photo-input" type="file" accept="image/*" multiple/>
+      <div class="small">Photos attach to the last selected line below.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <label>Add Line (Dropdowns) with Scope</label>
+    <div class="row head">
+      <div>#</div><div>Description</div><div>Unit</div><div>Qty</div><div>Price Each</div><div>Scope (per line)</div><div>Photos</div><div>Line $</div><div></div>
+    </div>
+    <div id="rows"></div>
+
+    <div class="toolbar" style="margin-top:10px">
+      <select id="catalog"><option value="">Catalog…</option></select>
+      <select id="qty-preset"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option></select>
+      <button id="add-from-catalog">Add</button>
+      <select id="bundle">
+        <option value="">Recommendations…</option>
+        <option value="beds">Bed Care (Pre + Edge + Mulch)</option>
+        <option value="lawn">Lawn Health (Spray + Level)</option>
+        <option value="cleanup">Cleanup (Leaves + Debris)</option>
+      </select>
+      <button id="add-bundle">Add Bundle</button>
+    </div>
+
+    <div class="right"><strong>Total:</strong> <span id="total">$0.00</span></div>
+  </section>
+
+  <section id="client-proposal" class="sheet hidden"></section>
+  <section id="quote-sheet" class="sheet hidden"></section>
+  <section id="proposal-form" class="sheet hidden"></section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+<script type="module" src="sow-app.js"></script>
+</body>
+</html>
